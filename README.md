@@ -1,6 +1,24 @@
+温馨提示：仓库所有试题都只有信号与系统部分,不包含电路、DSP、数字电路等其它专业课程试题。本仓库只聚焦于信号与系统专业课程<br>
 <table>
 <thead><tr><th>版本名称</th><th>下载地址</th></tr></thead>
 <tbody>
+<tr><td>2026年南京大学851信号与系统考研真题及答案回忆版.docx</td><td><a href="https://mbd.pub/o/bread/YZaWmppwZA==">下载</a></td></tr>
+<tr><td>2026年上海科技大学882信号与系统考研真题及答案回忆版.docx</td><td><a href="https://mbd.pub/o/bread/YZaWmppwZQ==">下载</a></td></tr>
+<tr><td>2026年上海理工大学871信号与系统考研真题及答案回忆版.docx</td><td><a href="https://mbd.pub/o/bread/YZaWmppwZg==">下载</a></td></tr>
+<tr><td>2026年苏州大学837信号与系统及数电考研真题及答案回忆版.docx</td><td><a href="https://mbd.pub/o/bread/YZaWmppwZw==">下载</a></td></tr>
+<tr><td>2026年天津工业大学812信号与系统考研真题及答案回忆版.docx</td><td><a href="https://mbd.pub/o/bread/YZaWmppwaA==">下载</a></td></tr>
+<tr><td>2026年西北师范大学844信号与系统考研真题及答案回忆版.docx</td><td><a href="https://mbd.pub/o/bread/YZaWmppwaQ==">下载</a></td></tr>
+<tr><td>2026年华南理工大学811信号与系统考研真题及答案回忆版.docx</td><td><a href="https://mbd.pub/o/bread/YZaWmppvbQ==">下载</a></td></tr>
+<tr><td>2026年华东理工大学814信号与系统考研真题及答案回忆版.docx</td><td><a href="https://mbd.pub/o/bread/YZaWmppvbA==">下载</a></td></tr>
+<tr><td>2026年河海大学863信号与系统和数字信号考研真题及答案回忆版.docx</td><td><a href="https://mbd.pub/o/bread/YZaWmppxaA==">下载</a></td></tr>
+<tr><td>2026年合肥工业大学833信号与系统及数字信号处理考研真题及答案回忆版.docx</td><td><a href="https://mbd.pub/o/bread/YZaWmppxZw==">下载</a></td></tr>
+<tr><td>2026年成都信息工程大学803信号与系统考研真题及答案回忆版.docx</td><td><a href="https://mbd.pub/o/bread/YZaWmppxZg==">下载</a></td></tr>
+<tr><td>2026年北京理工大学802信号与系统考研真题及答案回忆版.docx</td><td><a href="https://mbd.pub/o/bread/YZaWmppxZQ==">下载</a></td></tr>
+<tr><td>2026年重庆大学841信号与系统考研真题及答案回忆版.docx</td><td><a href="https://mbd.pub/o/bread/YZaWmppxZA==">下载</a></td></tr>
+<tr><td>2026年中国民航大学806信号与系统考研真题及答案回忆版.docx</td><td><a href="https://mbd.pub/o/bread/YZaWmppwbQ==">下载</a></td></tr>
+<tr><td>2026年中国海洋大学819信号与系统考研真题及答案回忆版.docx</td><td><a href="https://mbd.pub/o/bread/YZaWmppwbA==">下载</a></td></tr>
+<tr><td>2026年浙江工商大学822信号与系统考研真题及答案回忆版.docx</td><td><a href="https://mbd.pub/o/bread/YZaWmppwaw==">下载</a></td></tr>
+<tr><td>2026年云南大学847信号与系统考研数电数字信号真题及答案回忆版.docx</td><td><a href="https://mbd.pub/o/bread/YZaWmppwag==">下载</a></td></tr>
 <tr><td>2026年新疆大学827信号与系统考研真题及答案回忆版.docx</td><td><a href="https://mbd.pub/o/bread/YZaWlppraA==">下载</a></td></tr>
 <tr><td>2026年武汉工程大学834信号与系统考研真题及答案回忆版.docx</td><td><a href="https://mbd.pub/o/bread/YZaWlpprZw==">下载</a></td></tr>
 <tr><td>2026年天津理工大学822信号与系统考研真题及答案回忆版.docx</td><td><a href="https://mbd.pub/o/bread/YZaWlpprZg==">下载</a></td></tr>
@@ -35,7 +53,7 @@
 <tr><td>2026年中国石油大学(华东)830信号与系统考研真题及答案.pdf</td><td><a href="https://mbd.pub/o/bread/YZaVmZxsaQ==">下载</a></td></tr>
 <tr><td>2026年中北大学808信号与系统考研真题及答案.pdf</td><td><a href="https://mbd.pub/o/bread/YZaVmZxsag==">下载</a></td></tr>
 <tr><td>2026年成都电子科技大学858信号与系统考研真题及答案回忆版.docx</td><td><a href="https://mbd.pub/o/bread/YZaVmZxsZw==">下载</a></td></tr>
-<tr><td>2026哈尔滨工业大学803信号+数电考研真题及答案(仅信号与系统部分).pdf</td><td><a href="https://mbd.pub/o/bread/YZaVmZtxaw==">下载</a></td></tr>
+<tr><td>2026年哈尔滨工业大学803信号+数电考研真题及答案(仅信号与系统部分).pdf</td><td><a href="https://mbd.pub/o/bread/YZaVmZtxaw==">下载</a></td></tr>
 <tr><td>2026年中国科学技术大学843信号与系统考研真题及答案.pdf</td><td><a href="https://mbd.pub/o/bread/YZaVmZtxag==">下载</a></td></tr>
 <tr><td>2026年浙江大学842信号与数电考研真题及答案(仅信号与系统部分).pdf</td><td><a href="https://mbd.pub/o/bread/YZaVmZtxaQ==">下载</a></td></tr>
 <tr><td>2026年西安电子科技大学821信号与系统考研真题及答案.pdf</td><td><a href="https://mbd.pub/o/bread/YZaVmZtxaA==">下载</a></td></tr>
