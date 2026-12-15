@@ -2,6 +2,20 @@
 <table>
 <thead><tr><th>版本名称</th><th>下载地址</th></tr></thead>
 <tbody>
+<tr><td>2026年武汉大学807信号与系统考研真题及答案回忆版.docx</td><td><a href="https://mbd.pub/o/bread/YZaXlZhqbA==">下载</a></td></tr>
+<tr><td>2026年武汉理工大学855信号与系统及电路考研真题及答案回忆版.docx</td><td><a href="https://mbd.pub/o/bread/YZaXlZhqbQ==">下载</a></td></tr>
+<tr><td>2026年太原科技大学826信号与系统考研真题及答案回忆版.docx</td><td><a href="https://mbd.pub/o/bread/YZaXlZhsZg==">下载</a></td></tr>
+<tr><td>2026年沈阳工业大学807信号与系统考研真题及答案回忆版.docx</td><td><a href="https://mbd.pub/o/bread/YZaXlZhsZQ==">下载</a></td></tr>
+<tr><td>2026年深圳大学802信号与系统+通信原理考研真题及答案回忆版.docx</td><td><a href="https://mbd.pub/o/bread/YZaXlZhsZA==">下载</a></td></tr>
+<tr><td>2026年山西大学841信号与系统考研真题及答案回忆版.docx</td><td><a href="https://mbd.pub/o/bread/YZaXlZhrbQ==">下载</a></td></tr>
+<tr><td>2026年杭州电子科技大学843信号与系统考研真题及答案.docx</td><td><a href="https://mbd.pub/o/bread/YZaXlZhraw==">下载</a></td></tr>
+<tr><td>2026年国防科技大学831信号与系统考研真题及答案.docx</td><td><a href="https://mbd.pub/o/bread/YZaXlZhrag==">下载</a></td></tr>
+<tr><td>2026年广西科技大学809信号与系统考研真题及答案.docx</td><td><a href="https://mbd.pub/o/bread/YZaXlZhraQ==">下载</a></td></tr>
+<tr><td>2026年北京理工大学826信号处理导论考研真题及答案.docx</td><td><a href="https://mbd.pub/o/bread/YZaXlZhrZw==">下载</a></td></tr>
+<tr><td>2026年河北科技大学822信号与系统考研真题及答案回忆版.docx</td><td><a href="https://mbd.pub/o/bread/YZaXlZhrbA==">下载</a></td></tr>
+<tr><td>2026年中国石油大学（华东）830信号与系统考研真题及答案回忆版.docx</td><td><a href="https://mbd.pub/o/bread/YZaXlZhrZg==">下载</a></td></tr>
+<tr><td>2026年中国矿业大学824信号与系统考研真题及答案回忆版.docx</td><td><a href="https://mbd.pub/o/bread/YZaXlZhrZQ==">下载</a></td></tr>
+<tr><td>2026年西南交通大学824信号与系统考研真题及答案回忆版.docx</td><td><a href="https://mbd.pub/o/bread/YZaXlZhrZA==">下载</a></td></tr>
 <tr><td>2026年南京大学851信号与系统考研真题及答案回忆版.docx</td><td><a href="https://mbd.pub/o/bread/YZaWmppwZA==">下载</a></td></tr>
 <tr><td>2026年上海科技大学882信号与系统考研真题及答案回忆版.docx</td><td><a href="https://mbd.pub/o/bread/YZaWmppwZQ==">下载</a></td></tr>
 <tr><td>2026年上海理工大学871信号与系统考研真题及答案回忆版.docx</td><td><a href="https://mbd.pub/o/bread/YZaWmppwZg==">下载</a></td></tr>
