@@ -2,6 +2,9 @@
 <table>
 <thead><tr><th>版本名称</th><th>下载地址</th></tr></thead>
 <tbody>
+<tr><td>2026年长沙理工大学832信号与系统考研真题及答案回忆版.docx</td><td><a href="https://mbd.pub/o/bread/YZaZm5xyaQ==">下载</a></td></tr>
+<tr><td>2026年青岛科技大学852信号与系统考研真题及答案回忆版.docx</td><td><a href="https://mbd.pub/o/bread/YZaZm5xyaA==">下载</a></td></tr>
+<tr><td>2026年湖南师范大学898信号与系统考研真题及答案回忆版.docx</td><td><a href="https://mbd.pub/o/bread/YZaZm5xyZw==">下载</a></td></tr>
 <tr><td>2026年武汉大学807信号与系统考研真题及答案回忆版.docx</td><td><a href="https://mbd.pub/o/bread/YZaXlZhqbA==">下载</a></td></tr>
 <tr><td>2026年武汉理工大学855信号与系统及电路考研真题及答案回忆版.docx</td><td><a href="https://mbd.pub/o/bread/YZaXlZhqbQ==">下载</a></td></tr>
 <tr><td>2026年太原科技大学826信号与系统考研真题及答案回忆版.docx</td><td><a href="https://mbd.pub/o/bread/YZaXlZhsZg==">下载</a></td></tr>
